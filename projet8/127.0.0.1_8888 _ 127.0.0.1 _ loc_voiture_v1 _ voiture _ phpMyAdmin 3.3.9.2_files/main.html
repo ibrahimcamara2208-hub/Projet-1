@@ -1,0 +1,383 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!-- saved from url=(0117)http://127.0.0.1:8888/home/mysql/sql.php?db=loc_voiture_v1&table=voiture&token=442035cf61bbee27590a47aa7b2ae420&pos=0 -->
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="fr" lang="fr" dir="ltr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <link rel="icon" href="http://127.0.0.1:8888/home/mysql/favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="http://127.0.0.1:8888/home/mysql/favicon.ico" type="image/x-icon">
+    <title>phpMyAdmin</title>
+    <link rel="stylesheet" type="text/css" href="./phpmyadmin(1).css.php">
+    <link rel="stylesheet" type="text/css" href="./print.css" media="print">
+    <meta name="robots" content="noindex,nofollow">
+<script type="text/javascript">
+//<![CDATA[
+try {
+    // can't access this if on a different domain
+    var topdomain = top.document.domain;
+    // double-check just for sure
+    if (topdomain != self.document.domain) {
+        alert("Redirecting...");
+        top.location.replace(self.document.URL.substring(0, self.document.URL.lastIndexOf("/")+1));
+    }
+}
+catch(e) {
+    alert("Redirecting... (error: " + e);
+    top.location.replace(self.document.URL.substring(0, self.document.URL.lastIndexOf("/")+1));
+}
+//]]>
+</script>
+<script src="./mootools.js.télécharger" type="text/javascript"></script>
+<script src="./functions.js.télécharger" type="text/javascript"></script>
+<script src="./tooltip.js.télécharger" type="text/javascript"></script>
+<script type="text/javascript">
+// <![CDATA[
+// Updates the title of the frameset if possible (ns4 does not allow this)
+if (typeof(parent.document) != 'undefined' && typeof(parent.document) != 'unknown'
+    && typeof(parent.document.title) == 'string') {
+    parent.document.title = '127.0.0.1:8888 / 127.0.0.1 / loc_voiture_v1 / voiture | phpMyAdmin 3.3.9.2';
+}
+
+var PMA_messages = new Array();
+PMA_messages['strFormEmpty'] = 'Formulaire incomplet !';
+PMA_messages['strNotNumber'] = 'Ce n\'est pas un nombre !';
+PMA_messages['strClickToSelect'] = 'Cliquer pour sélectionner';
+PMA_messages['strClickToUnselect'] = 'Cliquer pour désélectionner';
+PMA_messages['strNoDropDatabases'] = '';
+PMA_messages['strDoYouReally'] = 'Voulez-vous vraiment effectuer ';
+PMA_messages['strDropDatabaseStrongWarning'] = 'Vous êtes sur le point de DÉTRUIRE une base de données!';
+PMA_messages['strBLOBRepositoryDisableStrongWarning'] = 'Vous allez DÉSACTIVER un dépôt BLOB!';
+PMA_messages['strBLOBRepositoryDisableAreYouSure'] = 'Êtes-vous certain de vouloir désactiver toutes les références BLOB pour la base loc_voiture_v1?';
+window.parent.addEvent(window, 'load', PMA_TT_init);
+// ]]>
+</script>
+    <meta name="OBGZip" content="true">
+        <!--[if IE 6]>
+    <style type="text/css">
+    /* <![CDATA[ */
+    html {
+        overflow-y: scroll;
+    }
+    /* ]]> */
+    </style>
+    <![endif]-->
+</head>
+
+<body>
+    <div id="serverinfo">
+<a href="http://127.0.0.1:8888/home/mysql/main.php?token=442035cf61bbee27590a47aa7b2ae420" class="item">        <img class="icon" src="./s_host.png" width="16" height="16" alt=""> 
+127.0.0.1</a>
+        <span class="separator"><img class="icon" src="./item_ltr.png" width="5" height="9" alt="-"></span>
+<a href="http://127.0.0.1:8888/home/mysql/db_structure.php?db=loc_voiture_v1&amp;token=442035cf61bbee27590a47aa7b2ae420" class="item">        <img class="icon" src="./s_db.png" width="16" height="16" alt=""> 
+loc_voiture_v1</a>
+        <span class="separator"><img class="icon" src="./item_ltr.png" width="5" height="9" alt="-"></span>
+<a href="http://127.0.0.1:8888/home/mysql/sql.php?db=loc_voiture_v1&amp;table=voiture&amp;token=442035cf61bbee27590a47aa7b2ae420" class="item">        <img class="icon" src="./s_tbl.png" width="16" height="16" alt=""> 
+voiture</a>
+</div><div id="topmenucontainer">
+<ul id="topmenu">
+<li class="active"><a class="tabactive" href="http://127.0.0.1:8888/home/mysql/sql.php?db=loc_voiture_v1&amp;table=voiture&amp;token=442035cf61bbee27590a47aa7b2ae420&amp;pos=0"><img class="icon" src="./b_browse.png" width="16" height="16" alt="">Afficher</a></li>
+<li><a class="tab" href="http://127.0.0.1:8888/home/mysql/tbl_structure.php?db=loc_voiture_v1&amp;table=voiture&amp;token=442035cf61bbee27590a47aa7b2ae420"><img class="icon" src="./b_props.png" width="16" height="16" alt="">Structure</a></li>
+<li><a class="tab" href="http://127.0.0.1:8888/home/mysql/tbl_sql.php?db=loc_voiture_v1&amp;table=voiture&amp;token=442035cf61bbee27590a47aa7b2ae420"><img class="icon" src="./b_sql.png" width="16" height="16" alt="">SQL</a></li>
+<li><a class="tab" href="http://127.0.0.1:8888/home/mysql/tbl_select.php?db=loc_voiture_v1&amp;table=voiture&amp;token=442035cf61bbee27590a47aa7b2ae420"><img class="icon" src="./b_search.png" width="16" height="16" alt="">Rechercher</a></li>
+<li><a class="tab" href="http://127.0.0.1:8888/home/mysql/tbl_tracking.php?db=loc_voiture_v1&amp;table=voiture&amp;token=442035cf61bbee27590a47aa7b2ae420"><img class="icon" src="./eye.png" width="16" height="16" alt="">Suivi</a></li>
+<li><a class="tab" href="http://127.0.0.1:8888/home/mysql/tbl_change.php?db=loc_voiture_v1&amp;table=voiture&amp;token=442035cf61bbee27590a47aa7b2ae420"><img class="icon" src="./b_insrow.png" width="16" height="16" alt="">Insérer</a></li>
+<li><a class="tab" href="http://127.0.0.1:8888/home/mysql/tbl_export.php?db=loc_voiture_v1&amp;table=voiture&amp;token=442035cf61bbee27590a47aa7b2ae420&amp;single_table=true"><img class="icon" src="./b_tblexport.png" width="16" height="16" alt="">Exporter</a></li>
+<li><a class="tab" href="http://127.0.0.1:8888/home/mysql/tbl_import.php?db=loc_voiture_v1&amp;table=voiture&amp;token=442035cf61bbee27590a47aa7b2ae420"><img class="icon" src="./b_tblimport.png" width="16" height="16" alt="">Importer</a></li>
+<li><a class="tab" href="http://127.0.0.1:8888/home/mysql/tbl_operations.php?db=loc_voiture_v1&amp;table=voiture&amp;token=442035cf61bbee27590a47aa7b2ae420"><img class="icon" src="./b_tblops.png" width="16" height="16" alt="">Opérations</a></li>
+<li><a class="tabcaution" href="http://127.0.0.1:8888/home/mysql/sql.php?db=loc_voiture_v1&amp;table=voiture&amp;token=442035cf61bbee27590a47aa7b2ae420&amp;reload=1&amp;sql_query=TRUNCATE+TABLE+%60voiture%60&amp;zero_rows=La+table+voiture+a+%C3%A9t%C3%A9+vid%C3%A9e&amp;goto=tbl_structure.php" onclick="return confirmLink(this, 'TRUNCATE TABLE `voiture`')"><img class="icon" src="./b_empty.png" width="16" height="16" alt="">Vider</a></li>
+<li><a class="tabcaution" href="http://127.0.0.1:8888/home/mysql/sql.php?db=loc_voiture_v1&amp;table=voiture&amp;token=442035cf61bbee27590a47aa7b2ae420&amp;reload=1&amp;purge=1&amp;sql_query=DROP+TABLE+%60voiture%60&amp;goto=db_structure.php&amp;zero_rows=La+table+voiture+a+%C3%A9t%C3%A9+effac%C3%A9e" onclick="return confirmLink(this, 'DROP TABLE `voiture`')"><img class="icon" src="./b_deltbl.png" width="16" height="16" alt="">Supprimer</a></li>
+</ul>
+<div class="clearfloat"></div></div>
+
+<script type="text/javascript">
+//<![CDATA[
+if (window.parent.updateTableTitle) window.parent.updateTableTitle('loc_voiture_v1.voiture', ' (2)');
+//]]>
+</script>
+<div align="left">
+<div class="success">Affichage des lignes 0 - 1 (~2<sup>1</sup> total, Traitement en 0.0015 sec.)</div><code class="sql"><span class="syntax"><span class="syntax_alpha syntax_alpha_reservedWord">SELECT</span>  <span class="syntax_punct">*</span> <br><span class="syntax_alpha syntax_alpha_reservedWord">FROM</span>  <span class="syntax_quote syntax_quote_backtick">`voiture`</span> <span class="syntax_white syntax_white_newline"></span><br><span class="syntax_alpha syntax_alpha_reservedWord">LIMIT</span> <span class="syntax_digit syntax_digit_integer">0</span> <span class="syntax_punct syntax_punct_listsep">,</span> <span class="syntax_digit syntax_digit_integer">30</span></span></code><div class="tools"><form action="http://127.0.0.1:8888/home/mysql/sql.php" method="post">
+<input type="hidden" name="db" value="loc_voiture_v1"><input type="hidden" name="table" value="voiture"><input type="hidden" name="token" value="442035cf61bbee27590a47aa7b2ae420"><input type="hidden" name="sql_query" value="SELECT * FROM `voiture`">
+<input type="hidden" name="profiling_form" value="1">
+<input type="checkbox" name="profiling" id="profiling" onclick="this.form.submit();"><label for="profiling">Profilage</label><noscript><input type="submit" value="Exécuter" /></noscript>
+</form>
+ [
+<a href="http://127.0.0.1:8888/home/mysql/tbl_sql.php?db=loc_voiture_v1&amp;table=voiture&amp;sql_query=SELECT+%2A+FROM+%60voiture%60&amp;show_query=1&amp;token=442035cf61bbee27590a47aa7b2ae420#querybox" onclick="window.parent.focus_querywindow('SELECT * FROM `voiture`'); return false;">Modifier</a>
+] [
+<a href="http://127.0.0.1:8888/home/mysql/import.php?db=loc_voiture_v1&amp;table=voiture&amp;sql_query=EXPLAIN+SELECT+%2A+FROM+%60voiture%60&amp;token=442035cf61bbee27590a47aa7b2ae420">Expliquer SQL</a>
+] [
+<a href="http://127.0.0.1:8888/home/mysql/import.php?db=loc_voiture_v1&amp;table=voiture&amp;sql_query=SELECT+%2A+FROM+%60voiture%60&amp;show_query=1&amp;show_as_php=1&amp;token=442035cf61bbee27590a47aa7b2ae420">Créer source PHP</a>
+] [
+<a href="http://127.0.0.1:8888/home/mysql/import.php?db=loc_voiture_v1&amp;table=voiture&amp;sql_query=SELECT+%2A+FROM+%60voiture%60&amp;show_query=1&amp;token=442035cf61bbee27590a47aa7b2ae420">Actualiser</a>
+]</div></div><br>
+
+<!-- Navigation bar -->
+<table border="0" cellpadding="2" cellspacing="0">
+<tbody><tr>
+    <td>
+    &nbsp;&nbsp;&nbsp;
+</td>
+<td align="center">
+    <form action="http://127.0.0.1:8888/home/mysql/sql.php" method="post" onsubmit="return (checkFormElementInRange(this, 'session_max_rows', '%d n\'est pas un numéro de ligne valable.', 1) &amp;&amp; checkFormElementInRange(this, 'pos', '%d n\'est pas un numéro de ligne valable.', 0-1))">
+        <input type="hidden" name="db" value="loc_voiture_v1"><input type="hidden" name="table" value="voiture"><input type="hidden" name="token" value="442035cf61bbee27590a47aa7b2ae420">        <input type="hidden" name="sql_query" value="SELECT * FROM `voiture`">
+        <input type="hidden" name="goto" value="tbl_structure.php">
+        <input type="submit" name="navig" value="Afficher :">
+        <input type="text" name="session_max_rows" size="3" value="30" class="textfield" onfocus="this.select()">
+        ligne(s) à partir de la ligne n°
+        <input type="text" name="pos" size="6" value="0" class="textfield" onfocus="this.select()">
+        <br>
+        en mode 
+<select name="disp_direction" id="top_direction_dropdown"><option value="horizontal" selected="selected">horizontal</option><option value="horizontalflipped">horizontal (en-têtes pivotés)</option><option value="vertical">vertical</option></select> et répéter les en-têtes à chaque groupe de 
+            <input type="text" size="3" name="repeat_cells" value="100" class="textfield">
+           
+    </form>
+</td>
+<td>
+    &nbsp;&nbsp;&nbsp;
+</td>
+    
+</tr>
+</tbody></table>
+
+    
+<form action="http://127.0.0.1:8888/home/mysql/sql.php" method="post">
+<input type="hidden" name="db" value="loc_voiture_v1"><input type="hidden" name="table" value="voiture"><input type="hidden" name="token" value="442035cf61bbee27590a47aa7b2ae420">Trier sur l'index: <select name="sql_query" onchange="this.form.submit();">
+<option value="SELECT * FROM `voiture` ORDER BY `immatriculation` ASC">PRIMARY (Croissant)</option><option value="SELECT * FROM `voiture` ORDER BY `immatriculation` DESC">PRIMARY (Décroissant)</option><option value="SELECT * FROM `voiture`" selected="selected">aucune</option></select>
+<noscript><input type="submit" value="Exécuter" /></noscript></form>
+<form method="post" action="http://127.0.0.1:8888/home/mysql/sql.php" name="displayOptionsForm" id="displayOptionsForm"><input type="hidden" name="db" value="loc_voiture_v1"><input type="hidden" name="table" value="voiture"><input type="hidden" name="sql_query" value="SELECT * FROM `voiture`"><input type="hidden" name="goto" value="tbl_structure.php"><input type="hidden" name="display_options_form" value="1"><input type="hidden" name="token" value="442035cf61bbee27590a47aa7b2ae420"><br><script type="text/javascript">
+// <![CDATA[
+window.addEvent('domready', function(){
+    var status = {
+        'true': '- ',
+        'false': '+ '
+    };
+
+    var anchordisplayoptions = new Element('a', {
+        'id': 'toggle_displayoptions',
+        'href': 'javascript:void(0)',
+        'events': {
+            'click': function(){
+                mySlidedisplayoptions.toggle();
+            }
+        }
+    });
+
+    anchordisplayoptions.appendText('Options');
+    anchordisplayoptions.injectBefore('displayoptions');
+
+    var slider_statusdisplayoptions = new Element('span', {
+        'id': 'slider_status_displayoptions'
+    });
+    slider_statusdisplayoptions.appendText('+ ');
+    slider_statusdisplayoptions.injectBefore('toggle_displayoptions');
+
+    var mySlidedisplayoptions = new Fx.Slide('displayoptions');
+        mySlidedisplayoptions.hide();
+            mySlidedisplayoptions.addEvent('complete', function() {
+                $('slider_status_displayoptions').set('html', status[mySlidedisplayoptions.open]);
+                    });
+
+    $('displayoptions').style.display="block";
+});
+    document.write('<div id="displayoptions"  style="display: none;">');
+    //]]>
+    </script><span id="slider_status_displayoptions">+ </span><a id="toggle_displayoptions" href="javascript:void(0)">Options</a><div style="margin: 0px; position: static; overflow: hidden; height: 0px;"><div id="displayoptions" style="display: block; margin: 0px;">
+    <noscript>
+    <div id="displayoptions" />
+    </noscript>
+    <fieldset><div class="formelement"><input type="radio" name="display_text" id="display_text_P" value="P" checked="checked">
+<label for="display_text_P">Textes réduits</label><br>
+<input type="radio" name="display_text" id="display_text_F" value="F">
+<label for="display_text_F">Textes complets</label><br>
+</div><div class="formelement"><input type="radio" name="relational_display" id="relational_display_K" value="K" checked="checked">
+<label for="relational_display_K">Relations : clés</label><br>
+<input type="radio" name="relational_display" id="relational_display_D" value="D">
+<label for="relational_display_D">Relations : colonnes descriptives</label><br>
+</div><div class="formelement"><input type="checkbox" name="display_binary" id="display_binary" checked="checked"><label for="display_binary">Montrer le contenu binaire</label><br><input type="checkbox" name="display_blob" id="display_blob"><label for="display_blob">Montrer le contenu BLOB</label><br><input type="checkbox" name="display_binary_as_hex" id="display_binary_as_hex" checked="checked"><label for="display_binary_as_hex">Montrer le contenu binaire en hexadécimal</label></div><div class="formelement"><input type="checkbox" name="hide_transformation" id="hide_transformation"><label for="hide_transformation">Cacher Transformation</label></div><div class="clearfloat"></div></fieldset><fieldset class="tblFooters"><input type="submit" value="Exécuter"></fieldset></div></div></form><form method="post" action="http://127.0.0.1:8888/home/mysql/tbl_row_action.php" name="rowsDeleteForm" id="rowsDeleteForm">
+<input type="hidden" name="db" value="loc_voiture_v1"><input type="hidden" name="table" value="voiture"><input type="hidden" name="token" value="442035cf61bbee27590a47aa7b2ae420"><input type="hidden" name="goto" value="sql.php">
+<table id="table_results" class="data">
+<thead><tr>
+                <th colspan="3">
+<a href="http://127.0.0.1:8888/home/mysql/sql.php?db=loc_voiture_v1&amp;table=voiture&amp;sql_query=SELECT+%2A+FROM+%60voiture%60&amp;goto=tbl_structure.php&amp;display_options_form=1&amp;display_text=F&amp;token=442035cf61bbee27590a47aa7b2ae420"><img class="fulltext" width="50" height="20" src="./s_fulltext.png" alt="Textes complets" title="Textes complets"></a>
+</th>
+            <th>
+<a href="http://127.0.0.1:8888/home/mysql/sql.php?db=loc_voiture_v1&amp;table=voiture&amp;sql_query=SELECT+%2A+FROM+%60voiture%60+ORDER+BY+%60voiture%60.%60immatriculation%60+ASC&amp;token=442035cf61bbee27590a47aa7b2ae420" title="Tri">immatriculation</a>
+</th><th>
+<a href="http://127.0.0.1:8888/home/mysql/sql.php?db=loc_voiture_v1&amp;table=voiture&amp;sql_query=SELECT+%2A+FROM+%60voiture%60+ORDER+BY+%60voiture%60.%60marque%60+ASC&amp;token=442035cf61bbee27590a47aa7b2ae420" title="Tri">marque</a>
+</th><th>
+<a href="http://127.0.0.1:8888/home/mysql/sql.php?db=loc_voiture_v1&amp;table=voiture&amp;sql_query=SELECT+%2A+FROM+%60voiture%60+ORDER+BY+%60voiture%60.%60modele%60+ASC&amp;token=442035cf61bbee27590a47aa7b2ae420" title="Tri">modele</a>
+</th><th>
+<a href="http://127.0.0.1:8888/home/mysql/sql.php?db=loc_voiture_v1&amp;table=voiture&amp;sql_query=SELECT+%2A+FROM+%60voiture%60+ORDER+BY+%60voiture%60.%60couleur%60+ASC&amp;token=442035cf61bbee27590a47aa7b2ae420" title="Tri">couleur</a>
+</th><th>
+<a href="http://127.0.0.1:8888/home/mysql/sql.php?db=loc_voiture_v1&amp;table=voiture&amp;sql_query=SELECT+%2A+FROM+%60voiture%60+ORDER+BY+%60voiture%60.%60kilometrage%60+ASC&amp;token=442035cf61bbee27590a47aa7b2ae420" title="Tri">kilometrage</a>
+</th><th>
+<a href="http://127.0.0.1:8888/home/mysql/sql.php?db=loc_voiture_v1&amp;table=voiture&amp;sql_query=SELECT+%2A+FROM+%60voiture%60+ORDER+BY+%60voiture%60.%60etat%60+ASC&amp;token=442035cf61bbee27590a47aa7b2ae420" title="Tri">etat</a>
+</th><th>
+<a href="http://127.0.0.1:8888/home/mysql/sql.php?db=loc_voiture_v1&amp;table=voiture&amp;sql_query=SELECT+%2A+FROM+%60voiture%60+ORDER+BY+%60voiture%60.%60energie%60+ASC&amp;token=442035cf61bbee27590a47aa7b2ae420" title="Tri">energie</a>
+</th></tr>
+</thead>
+        <tbody>
+    <tr class="odd">
+    <td align="center">
+        <input type="checkbox" id="id_rows_to_delete0" name="rows_to_delete[%60voiture%60.%60immatriculation%60+%3D+%27200+TU+200%27]" onclick="copyCheckboxesRange('rowsDeleteForm', 'id_rows_to_delete0','l');" value="DELETE FROM `loc_voiture_v1`.`voiture` WHERE `voiture`.`immatriculation` = '200 TU 200'">
+    </td>
+    <td align="center">
+
+<a href="http://127.0.0.1:8888/home/mysql/tbl_change.php?db=loc_voiture_v1&amp;table=voiture&amp;where_clause=%60voiture%60.%60immatriculation%60+%3D+%27200+TU+200%27&amp;clause_is_unique=1&amp;sql_query=SELECT+%2A+FROM+%60voiture%60&amp;goto=sql.php&amp;token=442035cf61bbee27590a47aa7b2ae420"><img src="./b_edit.png" title="Modifier" alt="Modifier" class="icon" width="16" height="16"></a>
+    </td>
+    <td align="center">
+
+<a href="http://127.0.0.1:8888/home/mysql/sql.php?db=loc_voiture_v1&amp;table=voiture&amp;sql_query=DELETE+FROM+%60loc_voiture_v1%60.%60voiture%60+WHERE+%60voiture%60.%60immatriculation%60+%3D+%27200+TU+200%27&amp;zero_rows=La+ligne+a+%C3%A9t%C3%A9+effac%C3%A9e&amp;goto=sql.php%3Fdb%3Dloc_voiture_v1%26table%3Dvoiture%26sql_query%3DSELECT%2B%252A%2BFROM%2B%2560voiture%2560%26zero_rows%3DLa%2Bligne%2Ba%2B%25C3%25A9t%25C3%25A9%2Beffac%25C3%25A9e%26goto%3Dtbl_structure.php%26token%3D442035cf61bbee27590a47aa7b2ae420&amp;token=442035cf61bbee27590a47aa7b2ae420" onclick="return confirmLink(this, 'DELETE FROM `loc_voiture_v1`.`voiture` WHERE `voiture`.`immatriculation` = \\\'200 TU 200\\\'')"><img src="./b_drop.png" title="Effacer" alt="Effacer" class="icon" width="16" height="16"></a>
+    </td>
+<td class="">200 TU 200</td>
+<td class="">MERCEDES</td>
+<td class="">CLASSE A</td>
+<td class="">NOIRE</td>
+<td align="right" class=" nowrap">10000</td>
+<td class="">BON</td>
+<td class="">ES</td>
+</tr>
+            
+    <tr class="even">
+    <td align="center">
+        <input type="checkbox" id="id_rows_to_delete1" name="rows_to_delete[%60voiture%60.%60immatriculation%60+%3D+%27300+TU+300%27]" onclick="copyCheckboxesRange('rowsDeleteForm', 'id_rows_to_delete1','l');" value="DELETE FROM `loc_voiture_v1`.`voiture` WHERE `voiture`.`immatriculation` = '300 TU 300'">
+    </td>
+    <td align="center">
+
+<a href="http://127.0.0.1:8888/home/mysql/tbl_change.php?db=loc_voiture_v1&amp;table=voiture&amp;where_clause=%60voiture%60.%60immatriculation%60+%3D+%27300+TU+300%27&amp;clause_is_unique=1&amp;sql_query=SELECT+%2A+FROM+%60voiture%60&amp;goto=sql.php&amp;token=442035cf61bbee27590a47aa7b2ae420"><img src="./b_edit.png" title="Modifier" alt="Modifier" class="icon" width="16" height="16"></a>
+    </td>
+    <td align="center">
+
+<a href="http://127.0.0.1:8888/home/mysql/sql.php?db=loc_voiture_v1&amp;table=voiture&amp;sql_query=DELETE+FROM+%60loc_voiture_v1%60.%60voiture%60+WHERE+%60voiture%60.%60immatriculation%60+%3D+%27300+TU+300%27&amp;zero_rows=La+ligne+a+%C3%A9t%C3%A9+effac%C3%A9e&amp;goto=sql.php%3Fdb%3Dloc_voiture_v1%26table%3Dvoiture%26sql_query%3DSELECT%2B%252A%2BFROM%2B%2560voiture%2560%26zero_rows%3DLa%2Bligne%2Ba%2B%25C3%25A9t%25C3%25A9%2Beffac%25C3%25A9e%26goto%3Dtbl_structure.php%26token%3D442035cf61bbee27590a47aa7b2ae420&amp;token=442035cf61bbee27590a47aa7b2ae420" onclick="return confirmLink(this, 'DELETE FROM `loc_voiture_v1`.`voiture` WHERE `voiture`.`immatriculation` = \\\'300 TU 300\\\'')"><img src="./b_drop.png" title="Effacer" alt="Effacer" class="icon" width="16" height="16"></a>
+    </td>
+<td class="">300 TU 300</td>
+<td class="">BMW</td>
+<td class="">SERIE 4</td>
+<td class="">BLANC</td>
+<td align="right" class=" nowrap">20000</td>
+<td class="">BON</td>
+<td class="">DIESEL</td>
+</tr>
+            
+</tbody>
+</table>
+
+    <img class="selectallarrow" width="38" height="22" src="./arrow_ltr.png" alt="Pour la sélection :">
+<a href="http://127.0.0.1:8888/home/mysql/sql.php?db=loc_voiture_v1&amp;table=voiture&amp;sql_query=SELECT+%2A+FROM+%60voiture%60&amp;goto=tbl_structure.php&amp;checkall=1&amp;token=442035cf61bbee27590a47aa7b2ae420" onclick="if (markAllRows('rowsDeleteForm')) return false;">Tout cocher</a>
+
+ / 
+
+<a href="http://127.0.0.1:8888/home/mysql/sql.php?db=loc_voiture_v1&amp;table=voiture&amp;sql_query=SELECT+%2A+FROM+%60voiture%60&amp;goto=tbl_structure.php&amp;token=442035cf61bbee27590a47aa7b2ae420" onclick="if (unMarkAllRows('rowsDeleteForm')) return false;">Tout décocher</a>
+
+<i>Pour la sélection :</i>
+<button class="mult_submit" type="submit" name="submit_mult" value="Modifier" title="Modifier">
+<img src="./b_edit.png" title="Modifier" alt="Modifier" class="icon" width="16" height="16"></button>
+<button class="mult_submit" type="submit" name="submit_mult" value="Effacer" title="Effacer">
+<img src="./b_drop.png" title="Effacer" alt="Effacer" class="icon" width="16" height="16"></button>
+<button class="mult_submit" type="submit" name="submit_mult" value="Exporter" title="Exporter">
+<img src="./b_tblexport.png" title="Exporter" alt="Exporter" class="icon" width="16" height="16"></button>
+
+<input type="hidden" name="sql_query" value="SELECT * FROM `voiture`">
+<input type="hidden" name="url_query" value="db=loc_voiture_v1&amp;table=voiture&amp;token=442035cf61bbee27590a47aa7b2ae420&amp;goto=tbl_sql.php&amp;back=tbl_sql.php">
+<input type="hidden" name="clause_is_unique" value="1">
+</form>
+<br>
+
+<!-- Navigation bar -->
+<table border="0" cellpadding="2" cellspacing="0">
+<tbody><tr>
+    <td>
+    &nbsp;&nbsp;&nbsp;
+</td>
+<td align="center">
+    <form action="http://127.0.0.1:8888/home/mysql/sql.php" method="post" onsubmit="return (checkFormElementInRange(this, 'session_max_rows', '%d n\'est pas un numéro de ligne valable.', 1) &amp;&amp; checkFormElementInRange(this, 'pos', '%d n\'est pas un numéro de ligne valable.', 0-1))">
+        <input type="hidden" name="db" value="loc_voiture_v1"><input type="hidden" name="table" value="voiture"><input type="hidden" name="token" value="442035cf61bbee27590a47aa7b2ae420">        <input type="hidden" name="sql_query" value="SELECT * FROM `voiture`">
+        <input type="hidden" name="goto" value="tbl_structure.php">
+        <input type="submit" name="navig" value="Afficher :">
+        <input type="text" name="session_max_rows" size="3" value="30" class="textfield" onfocus="this.select()">
+        ligne(s) à partir de la ligne n°
+        <input type="text" name="pos" size="6" value="0" class="textfield" onfocus="this.select()">
+        <br>
+        en mode 
+<select name="disp_direction" id="bottom_direction_dropdown"><option value="horizontal" selected="selected">horizontal</option><option value="horizontalflipped">horizontal (en-têtes pivotés)</option><option value="vertical">vertical</option></select> et répéter les en-têtes à chaque groupe de 
+            <input type="text" size="3" name="repeat_cells" value="100" class="textfield">
+           
+    </form>
+</td>
+<td>
+    &nbsp;&nbsp;&nbsp;
+</td>
+    
+</tr>
+</tbody></table>
+
+    <fieldset><legend>Opérations sur les résultats de la requête</legend>
+<a href="http://127.0.0.1:8888/home/mysql/sql.php?db=loc_voiture_v1&amp;table=voiture&amp;printview=1&amp;sql_query=SELECT+%2A+FROM+%60voiture%60&amp;token=442035cf61bbee27590a47aa7b2ae420" target="print_view"><img src="./b_print.png" title="Version imprimable" alt="Version imprimable" class="icon" width="16" height="16"> Version imprimable</a>
+
+
+<a href="http://127.0.0.1:8888/home/mysql/sql.php?db=loc_voiture_v1&amp;table=voiture&amp;printview=1&amp;sql_query=SELECT+%2A+FROM+%60voiture%60&amp;display_text=F&amp;token=442035cf61bbee27590a47aa7b2ae420" target="print_view"><img src="./b_print.png" title="Version imprimable (avec textes complets)" alt="Version imprimable (avec textes complets)" class="icon" width="16" height="16"> Version imprimable (avec textes complets)</a>
+
+
+<a href="http://127.0.0.1:8888/home/mysql/tbl_export.php?db=loc_voiture_v1&amp;table=voiture&amp;printview=1&amp;sql_query=SELECT+%2A+FROM+%60voiture%60&amp;single_table=true&amp;unlim_num_rows=2&amp;token=442035cf61bbee27590a47aa7b2ae420"><img src="./b_tblexport.png" title="Exporter" alt="Exporter" class="icon" width="16" height="16"> Exporter</a>
+
+
+<a href="http://127.0.0.1:8888/home/mysql/view_create.php?db=loc_voiture_v1&amp;table=voiture&amp;printview=1&amp;sql_query=SELECT+%2A+FROM+%60voiture%60&amp;token=442035cf61bbee27590a47aa7b2ae420"><img src="./b_views.png" title="CREATE VIEW" alt="CREATE VIEW" class="icon" width="16" height="16"> CREATE VIEW</a>
+
+</fieldset><br>
+<form action="http://127.0.0.1:8888/home/mysql/sql.php" method="post" onsubmit="return emptyFormElements(this, 'fields[label]');">
+<input type="hidden" name="token" value="442035cf61bbee27590a47aa7b2ae420"><input type="hidden" name="goto" value="sql.php?db=loc_voiture_v1&amp;table=voiture&amp;token=442035cf61bbee27590a47aa7b2ae420&amp;sql_query=SELECT+%2A+FROM+%60voiture%60&amp;id_bookmark=1">
+<input type="hidden" name="fields[dbase]" value="loc_voiture_v1">
+<input type="hidden" name="fields[user]" value="root">
+<input type="hidden" name="fields[query]" value="SELECT+%2A+FROM+%60voiture%60">
+<fieldset>
+    <legend><img class="icon" src="./b_bookmark.png" width="16" height="16" alt="Conserver cette requête dans les signets">Conserver cette requête dans les signets    </legend>
+
+    <div class="formelement">
+        <label for="fields_label_">Intitulé:</label>
+        <input type="text" id="fields_label_" name="fields[label]" value="">
+    </div>
+
+    <div class="formelement">
+        <input type="checkbox" name="bkm_all_users" id="bkm_all_users" value="true">
+        <label for="bkm_all_users">Signet visible pour les autres utilisateurs</label>
+    </div>
+
+    <div class="clearfloat"></div>
+</fieldset>
+<fieldset class="tblFooters">
+    <input type="submit" name="store_bkm" value="Conserver cette requête dans les signets">
+</fieldset>
+</form>
+        <div class="notice"><span id="footnote_1"><sup>1</sup> Peut être approximatif. Voir <a href="http://127.0.0.1:8888/home/mysql/Documentation.html#faq3_11" target="Documentation">FAQ 3.11</a></span><br></div><script type="text/javascript">
+//<![CDATA[
+// updates current settings
+if (window.parent.setAll) {
+    window.parent.setAll('fr-utf-8', 'utf8_general_ci', '1', 'loc_voiture_v1', 'voiture', '442035cf61bbee27590a47aa7b2ae420');
+}
+    // set current db, table and sql query in the querywindow
+if (window.parent.reload_querywindow) {
+    window.parent.reload_querywindow(
+        'loc_voiture_v1',
+        'voiture',
+        '');
+}
+    
+if (window.parent.frame_content) {
+    // reset content frame name, as querywindow needs to set a unique name
+    // before submitting form data, and navigation frame needs the original name
+    if (typeof(window.parent.frame_content.name) != 'undefined'
+     && window.parent.frame_content.name != 'frame_content') {
+        window.parent.frame_content.name = 'frame_content';
+    }
+    if (typeof(window.parent.frame_content.id) != 'undefined'
+     && window.parent.frame_content.id != 'frame_content') {
+        window.parent.frame_content.id = 'frame_content';
+    }
+    //window.parent.frame_content.setAttribute('name', 'frame_content');
+    //window.parent.frame_content.setAttribute('id', 'frame_content');
+}
+//]]>
+</script>
+<div id="selflink" class="print_ignore">
+<a href="http://127.0.0.1:8888/home/mysql/index.php?db=loc_voiture_v1&amp;table=voiture&amp;target=sql.php&amp;token=442035cf61bbee27590a47aa7b2ae420" title="Ouvrir une nouvelle fenêtre phpMyAdmin" target="_blank"><img class="icon" src="./window-new.png" alt="Ouvrir une nouvelle fenêtre phpMyAdmin"></a>
+</div>
+
+
+</body></html>
